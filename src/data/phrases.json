@@ -2,71 +2,71 @@
     {
       "phrase": "May the Force be with you." ,
       "author": "Star Wars",
-      "image": "url(/image/Star-wars-logo-new-tall.png)"
+      "image": "/image/Star-wars-logo-new-tall.png"
     },
     {
       "phrase": "Here's looking at you, kid." ,
       "author": "Casablanca",
-      "image": "url(/image/CasablancaPoster-Gold.png)"
+      "image": "/image/CasablancaPoster-Gold.png"
       },
     {
       "phrase": "I'm gonna make him an offer he can't refuse.",
       "author": "The Godfather",
-      "image": "url(/image/godfather.png)"
+      "image": "/image/godfather.png"
     },
     {
       "phrase": "There's no place like home.",
       "author": "The Wizard of Oz",
-      "image": "url(/image/OzWeb.png)"
+      "image": "/image/OzWeb.png"
     },
     {
       "phrase": "Frankly, my dear, I don't give a damn." ,
       "author": "Gone with the Wind",
-      "image": "url(/image/gone-with-the-wind-1939.png)"
+      "image": "/image/gone-with-the-wind-1939.png"
     },
     {
       "phrase": "I'll be back.",
       "author": "The Terminator",
-      "image": "url(/image/TheTerminatorCartel.png)" 
+      "image": "/image/TheTerminatorCartel.png" 
     },
     {
       "phrase": "You can't handle the truth!" ,
       "author": "A Few Good Men",
-      "image": "url(/image/A-few-good-men.png)" 
+      "image": "/image/A-few-good-men.png" 
     },
     {
       "phrase": "Life is like a box of chocolates, you never know what you're gonna get." ,
       "author": "Forrest Gump",
-      "image": "url(/image/Forrest_Gump_poster.png)"
+      "image": "/image/Forrest_Gump_poster.png"
     },
     {
       "phrase": "You're gonna need a bigger boat." ,
       "author": "Jaws",
-      "image": "url(/image/jaws-poster-2.png)"
+      "image": "/image/jaws-poster-2.png"
     },
     {
       "phrase": "Go ahead, make my day." ,
       "author": "Sudden Impact",
-      "image": "url(/image/Sudden-impact.png)"
+      "image": "/image/Sudden-impact.png"
     },
      {
       "phrase": "Bond. James Bond." ,
       "author": "Dr. No",
-      "image":"url(/image/Dr-No.png)" 
+      "image":"/image/Dr-No.png" 
     },
     {
       "phrase": "Elementary, my dear Watson." ,
       "author": "The Adventures of Sherlock Holmes",
-      "image":"url(/image/Sherlock.png)"
+      "image":"/image/Sherlock.png"
       },
     {
       "phrase": "Nobody puts Baby in a corner." ,
       "author": "Dirty Dancing",
-      "image":"url(/image/Dirty_dancing.png)" 
+      "image":"/image/Dirty_dancing.png" 
     },
     {
       "phrase": "Show me the money!" ,
       "author": "Jerry Maguire",
-      "image":"url(/image/Jerry_Maguire_movie_poster.png)"
+      "image":"/image/Jerry_Maguire_movie_poster.png"
     }
 ]
